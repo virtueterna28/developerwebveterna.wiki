@@ -23,8 +23,7 @@ foto Abhipraya Damas Okta Ardana di sebelah kanan :
 dibawah foto diberikan moto hidup berikut: "Bertakwa, Disiplin dan Inovatif Dalam Berkarya
 
 3. deskripsi Diri Pribadi
-beliau dimata awalnya adalah santri biasa non alumni yang menempuh pendikan
-
+beliau Sering dipanggil mbah di asrama dan di sekolah karena ia adalah juru bahasa jawa krama dan sering di panggil skater sebab sering bermain skateboard di asrama daris dan di aula utama,ia selalu menggunakan bandana berwarna biru sebagai simbol kebudayaan dirinya. selain itu ia juga menjabat sebagai pengurus takmir masjid baiturrohmah sebagi kreatifitas serta menjadi anak kesayangan ust nur yang sering membenarkan sound masjid.
 
 4.Riwayat Organisasi
 a. DKM Baiturrohmah (Dewan kemakmuran masjid Baiturrohmah)
