@@ -14,7 +14,7 @@ Nama Panggilan : Damas
 Alias : Mbah, Skater, tukang sound masjid, anak pak mahdi
 Tempat dan Tanggal Lahir : Bojonegoro, 16 oktober 2026
 kuliah : Universitas Surabaya, Fakultas bahasa dan seni, DKV
-Hobi : 
+Hobi : bersepeda, desain
 Kewarganegaraan / Suku : WNI /suku jawa tegal
 Alamat : Bojonegoro, JAWA TIMUR
 Kontak : +62 858-5276-4293
