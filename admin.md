@@ -31,7 +31,7 @@ departemen seni dan kreasi
 b. Team BTS dan Artistik Veterna
 Koordinator Website Veterna
 b. Ketua ekstrakurikuler Multimedia
-KDesain editing dan tipografi
+Desain editing dan tipografi
 
 5. Keahlian & Kualifikasi (Skills & Qualifications)
 Keahlian Teknis (Hard Skills): penguasaan bahasa pemrograman c++ dan HTML, Desain , Editing Video, web Developer dan 
@@ -40,7 +40,9 @@ Penguasaan Bahasa: Indonesia, Jawa krama, dan Inggris
 
 6. Prestasi, Karya, & Penghargaan
 Penghargaan atau kompetisi yang pernah dimenangkan.
-
+- (JUARA 2) HIMASOS UINSA dengan bangga mempersembahkan Medkom Jelajah Kemerdekaan!
+- lomba ELECTRICAL VISION II 2026
+- LOMBA POSTER NASIONAL PUBLIC HEALTH PROJECT 2025 um malang
 
 
 Gaya desain: bersih, minimalis, dan berjiwa muda. Gunakan palet warna khas yaitu biru dengan animasi halus. Sertakan tombol-tombol ajakan bertindak (CTA) seperti “Hubungi Kami” warnai header dengan warna biru #233686
