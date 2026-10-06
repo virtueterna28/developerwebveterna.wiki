@@ -1,7 +1,12 @@
 Buatkan sebuah website modern, elegan, dan informatif untuk Biodata web developer Veterna dengan atas nama "Abhipraya Damas Okta Ardana ", sebuah seseorang ahli IT di lingkungan pondok pesantren Ar-rohmah putra.Halaman utama harus memiliki tampilan pembuka (hero section) dengan gambar berkualitas tinggi, logo Damas
 , buat image slider di bagian home page bagian header dengan image berikut :
 
-logo Damas :
+https://github.com/virtueterna28/developerwebveterna/blob/main/gambar/IMG_20250405_081349.jpg?raw=true
+https://github.com/virtueterna28/developerwebveterna/blob/main/gambar/IMG_20250405_081444.jpg?raw=true
+https://github.com/virtueterna28/developerwebveterna/blob/main/gambar/IMG_20250405_081457.jpg?raw=true
+https://github.com/virtueterna28/developerwebveterna/blob/main/gambar/IMG_20250405_081543.jpg?raw=true
+
+logo Damas :https://github.com/virtueterna28/developerwebveterna/blob/main/Logo.png?raw=true
 
 Tampilkan bagian-bagian berikut di halaman utama:
 1. sambutan Koordinator Website Veterna
@@ -19,7 +24,7 @@ Kewarganegaraan / Suku : WNI /suku jawa tegal
 Alamat : Bojonegoro, JAWA TIMUR
 Kontak : +62 858-5276-4293
 Email : abhiprayadamas2008@gmail.com
-foto Abhipraya Damas Okta Ardana di sebelah kanan :
+foto Abhipraya Damas Okta Ardana di sebelah kiri : https://github.com/virtueterna28/developerwebveterna/blob/main/gambar/abhipraya-damas.jpg?raw=true
 dibawah foto diberikan moto hidup berikut: "Bertakwa, Disiplin dan Inovatif Dalam Berkarya
 
 3. deskripsi Diri Pribadi
@@ -37,6 +42,7 @@ Desain editing dan tipografi
 Keahlian Teknis (Hard Skills): penguasaan bahasa pemrograman c++ dan HTML, Desain , Editing Video, web Developer dan 
 Keahlian Non-Teknis (Soft Skills): Kepemimpinan, komunikasi, manajemen waktu, dan pemecahan masalah.
 Penguasaan Bahasa: Indonesia, Jawa krama, dan Inggris
+Foto kanan 1.1: https://github.com/virtueterna28/web/blob/main/mentahan%20aset%20web/Beranda/damas.jpeg?raw=true 
 
 6. Prestasi, Karya, & Penghargaan
 Penghargaan atau kompetisi yang pernah dimenangkan.
