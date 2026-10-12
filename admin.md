@@ -1,4 +1,4 @@
-Buatkan sebuah website modern, elegan, dan informatif untuk Biodata web developer Veterna dengan atas nama "Abhipraya Damas Okta Ardana ", sebuah seseorang ahli IT di lingkungan pondok pesantren Ar-rohmah putra.Halaman utama harus memiliki tampilan pembuka (hero section) dengan gambar berkualitas tinggi, logo Damas
+website modern, elegan, dan informatif untuk Biodata web developer Veterna dengan atas nama "Abhipraya Damas Okta Ardana ", sebuah seseorang ahli IT di lingkungan pondok pesantren Ar-rohmah putra.Halaman utama harus memiliki tampilan pembuka (hero section) dengan gambar berkualitas tinggi, logo Damas
 , buat image slider di bagian home page bagian header dengan image berikut :
 
 https://github.com/virtueterna28/developerwebveterna/blob/main/gambar/IMG_20250405_081349.jpg?raw=true
